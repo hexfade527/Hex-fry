@@ -31,8 +31,10 @@ hardcoded.
 ## Installation
 
 ```bash
-git clone <this-repo-url> hex-fry
+git clone https://github.com/hexfade527/Hex-fry.git
+
 cd hex-fry
+
 bash install.sh          # attempts to install every tool it can
 # or:
 bash install.sh --check  # report status only, install nothing
