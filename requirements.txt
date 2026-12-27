@@ -1,0 +1,14 @@
+# HEX FRY's own interface has zero third-party Python dependencies --
+# it only uses the standard library (os, sys, subprocess, shutil,
+# platform, re, shlex, textwrap, dataclasses, time) so that it stays
+# lightweight on constrained Termux installs and never fights with the
+# dependencies of the security tools it launches.
+#
+# Requires: Python >= 3.8
+#
+# This file is intentionally near-empty. The tools HEX FRY manages
+# (ffuf, gobuster, hydra, hashcat, etc.) are separate system binaries
+# installed via install.sh or your OS package manager, not Python
+# packages -- except for dirsearch and patator, which install.sh pulls
+# in with `pip install dirsearch patator` where a native package isn't
+# available.
